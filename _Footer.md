@@ -1,0 +1,1 @@
+Automation makes life easier
